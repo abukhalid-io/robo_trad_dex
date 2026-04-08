@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*.json
+*.csv
+temp_training_data/
+models/
